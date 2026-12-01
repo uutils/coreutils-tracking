@@ -774,7 +774,7 @@
       "cumulative_authors": "300"
     },
     "uutils": {
-      "commits": "224",
+      "commits": "225",
       "authors": "36",
       "cumulative_authors": "915"
     }
@@ -798,9 +798,9 @@
       "cumulative_authors": "304"
     },
     "uutils": {
-      "commits": "326",
-      "authors": "62",
-      "cumulative_authors": "974"
+      "commits": "330",
+      "authors": "63",
+      "cumulative_authors": "975"
     }
   },
   "2026-08": {
@@ -812,7 +812,7 @@
     "uutils": {
       "commits": "513",
       "authors": "63",
-      "cumulative_authors": "1012"
+      "cumulative_authors": "1013"
     }
   },
   "2026-09": {
@@ -822,21 +822,33 @@
       "cumulative_authors": "309"
     },
     "uutils": {
-      "commits": "464",
-      "authors": "65",
-      "cumulative_authors": "1048"
+      "commits": "472",
+      "authors": "66",
+      "cumulative_authors": "1050"
     }
   },
   "2026-10": {
     "gnu": {
-      "commits": "130",
-      "authors": "12",
-      "cumulative_authors": "315"
+      "commits": "166",
+      "authors": "13",
+      "cumulative_authors": "316"
     },
     "uutils": {
-      "commits": "521",
-      "authors": "87",
-      "cumulative_authors": "1104"
+      "commits": "626",
+      "authors": "91",
+      "cumulative_authors": "1109"
+    }
+  },
+  "2026-11": {
+    "gnu": {
+      "commits": "148",
+      "authors": "8",
+      "cumulative_authors": "318"
+    },
+    "uutils": {
+      "commits": "434",
+      "authors": "82",
+      "cumulative_authors": "1152"
     }
   }
 }
