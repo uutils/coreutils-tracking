@@ -527,7 +527,7 @@
     "nproc-override.log": "PASS",
     "nproc-positive.log": "PASS",
     "nproc-quota-systemd.log": "PASS",
-    "nproc-quota.log": "FAIL"
+    "nproc-quota.log": "PASS"
   },
   "numfmt": {
     "mb-non-utf8.log": "PASS",
