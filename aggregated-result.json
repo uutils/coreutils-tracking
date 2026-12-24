@@ -25,7 +25,8 @@
     "from.log": "PASS",
     "no-x.log": "PASS",
     "posix-H.log": "PASS",
-    "recurse.log": "PASS"
+    "recurse.log": "PASS",
+    "verbose-dangling-symlink.log": "FAIL"
   },
   "chmod": {
     "c-option.log": "PASS",
@@ -33,33 +34,41 @@
     "equals.log": "PASS",
     "ignore-symlink.log": "PASS",
     "inaccessible.log": "PASS",
+    "mode-whitespace.log": "PASS",
     "no-x.log": "PASS",
     "octal.log": "PASS",
     "only-op.log": "PASS",
     "partial-fail.log": "PASS",
+    "reference-order.log": "PASS",
+    "rename.log": "SKIP",
+    "report-setgid.log": "FAIL",
     "setgid.log": "PASS",
     "silent.log": "PASS",
-    "symlinks.log": "PASS",
-    "thru-dangling.log": "PASS",
+    "symlink-enotsup.log": "PASS",
+    "symlinks.log": "FAIL",
+    "thru-dangling.log": "FAIL",
     "umask-x.log": "PASS",
     "usage.log": "PASS"
   },
   "chown": {
     "basic.log": "PASS",
+    "cannot-access.log": "PASS",
     "deref.log": "PASS",
     "preserve-root.log": "PASS",
-    "separator.log": "PASS"
+    "separator.log": "PASS",
+    "verbose-dangling-symlink.log": "FAIL"
   },
   "chroot": {
     "chroot-credentials.log": "PASS",
-    "chroot-fail.log": "PASS"
+    "chroot-fail.log": "PASS",
+    "chroot-userspec-uid.log": "SKIP"
   },
   "cksum": {
     "b2sum.log": "PASS",
     "cksum-a.log": "PASS",
     "cksum-base64-untagged.log": "PASS",
     "cksum-base64.log": "PASS",
-    "cksum-c.log": "PASS",
+    "cksum-c.log": "FAIL",
     "cksum-raw.log": "PASS",
     "cksum-sha3.log": "PASS",
     "cksum.log": "PASS",
@@ -83,17 +92,18 @@
   },
   "cp": {
     "abuse.log": "PASS",
-    "acl.log": "PASS",
+    "acl.log": "FAIL",
     "attr-existing.log": "PASS",
     "backup-1.log": "PASS",
-    "backup-dir.log": "PASS",
+    "backup-dir.log": "FAIL",
     "backup-is-src.log": "PASS",
+    "backup-unreadable.log": "FAIL",
     "capability.log": "PASS",
     "copy-FMR.log": "PASS",
     "cp-HL.log": "PASS",
     "cp-a-selinux.log": "PASS",
     "cp-deref.log": "PASS",
-    "cp-i.log": "PASS",
+    "cp-i.log": "FAIL",
     "cp-mv-backup.log": "PASS",
     "cp-mv-enotsup-xattr.log": "PASS",
     "cp-parents.log": "PASS",
@@ -105,13 +115,14 @@
     "dir-vs-file.log": "PASS",
     "existing-perm-dir.log": "PASS",
     "existing-perm-race.log": "PASS",
+    "fail-create-hole.log": "SKIP",
     "fail-perm.log": "PASS",
     "file-perm-race.log": "PASS",
     "into-self.log": "PASS",
     "keep-directory-symlink.log": "PASS",
     "link-deref.log": "PASS",
     "link-heap.log": "PASS",
-    "link-no-deref.log": "PASS",
+    "link-no-deref.log": "FAIL",
     "link-preserve.log": "PASS",
     "link-symlink.log": "PASS",
     "link.log": "PASS",
@@ -131,6 +142,7 @@
     "preserve-slink-time.log": "PASS",
     "proc-short-read.log": "PASS",
     "proc-zero-len.log": "PASS",
+    "r-T-symlink.log": "PASS",
     "r-vs-symlink.log": "PASS",
     "readonly-dir.log": "PASS",
     "reflink-auto.log": "PASS",
@@ -143,24 +155,28 @@
     "sparse-perf.log": "PASS",
     "sparse-to-pipe.log": "PASS",
     "sparse.log": "PASS",
-    "special-bits.log": "PASS",
+    "special-bits.log": "FAIL",
     "special-f.log": "PASS",
     "src-base-dot.log": "PASS",
     "symlink-slash.log": "PASS",
-    "thru-dangling.log": "PASS"
+    "thru-dangling.log": "PASS",
+    "verbose-parents-quote.log": "FAIL",
+    "xattr.log": "FAIL"
   },
   "csplit": {
     "csplit-1000.log": "PASS",
     "csplit-heap.log": "PASS",
     "csplit-io-err.log": "PASS",
     "csplit-suppress-matched.log": "PASS",
-    "csplit.log": "PASS"
+    "csplit.log": "FAIL",
+    "guard-input.log": "FAIL"
   },
   "cut": {
     "bounded-memory.log": "PASS",
     "cut-huge-range.log": "PASS",
-    "cut.log": "PASS",
-    "mb-non-utf8.log": "PASS"
+    "cut.log": "FAIL",
+    "mb-non-utf8.log": "PASS",
+    "mb-short-read.log": "FAIL"
   },
   "date": {
     "date-debug.log": "FAIL",
@@ -169,9 +185,10 @@
     "date-locale-hour.log": "PASS",
     "date-next-dow.log": "PASS",
     "date-sec.log": "PASS",
+    "date-set.log": "ERROR",
     "date-thailand.log": "PASS",
     "date-tz.log": "PASS",
-    "date.log": "PASS",
+    "date.log": "FAIL",
     "percent-percent.log": "PASS",
     "reference.log": "PASS",
     "resolution.log": "PASS"
@@ -181,7 +198,7 @@
     "bytes.log": "PASS",
     "conv-case.log": "PASS",
     "direct.log": "PASS",
-    "fail-ftruncate-fstat.log": "FAIL",
+    "fail-ftruncate-fstat.log": "SKIP",
     "misc.log": "FAIL",
     "no-allocate.log": "PASS",
     "nocache.log": "PASS",
@@ -207,6 +224,7 @@
     "header.log": "PASS",
     "no-mtab-status-masked-proc.log": "PASS",
     "no-mtab-status.log": "PASS",
+    "open.log": "FAIL",
     "over-mount-device.log": "PASS",
     "problematic-chars.log": "PASS",
     "skip-duplicates.log": "SKIP",
@@ -251,25 +269,26 @@
   },
   "env": {
     "env-S-script.log": "PASS",
-    "env-S.log": "PASS",
+    "env-S.log": "FAIL",
     "env-null.log": "PASS",
     "env-signal-handler.log": "FAIL",
     "env.log": "PASS",
-    "env0-from.log": "PASS",
+    "env0-from.log": "FAIL",
     "printenv.log": "PASS"
   },
   "expand": {
     "bounded-memory.log": "PASS",
-    "expand.log": "PASS",
+    "expand.log": "FAIL",
     "mb.log": "PASS"
   },
   "expr": {
     "expr-multibyte.log": "PASS",
-    "expr.log": "PASS"
+    "expr.log": "FAIL"
   },
   "factor": {
     "factor-parallel.log": "PASS",
-    "factor.log": "PASS"
+    "factor.log": "PASS",
+    "mulredc2-infloop.log": "PASS"
   },
   "fmt": {
     "base.log": "PASS",
@@ -283,7 +302,7 @@
     "fold-nbsp.log": "PASS",
     "fold-spaces.log": "PASS",
     "fold-zero-width.log": "PASS",
-    "fold.log": "PASS",
+    "fold.log": "FAIL",
     "multiple-files.log": "PASS"
   },
   "groups": {
@@ -297,8 +316,9 @@
     "head-n0.log": "PASS",
     "head-pos.log": "PASS",
     "head-write-error.log": "PASS",
-    "head.log": "PASS",
-    "quote-headers.log": "PASS"
+    "head.log": "FAIL",
+    "quote-headers.log": "PASS",
+    "short-read.log": "PASS"
   },
   "help": {
     "help-version-getopt.log": "PASS"
@@ -312,13 +332,13 @@
     "zero.log": "PASS"
   },
   "install": {
-    "basic-1.log": "PASS",
+    "basic-1.log": "FAIL",
     "create-leading.log": "PASS",
     "d-slashdot.log": "PASS",
     "install-C-immutable.log": "PASS",
     "install-C-root.log": "PASS",
     "install-C-selinux.log": "PASS",
-    "install-C.log": "PASS",
+    "install-C.log": "ERROR",
     "install-Z-selinux.log": "PASS",
     "stdin.log": "PASS",
     "strip-program.log": "PASS",
@@ -326,7 +346,7 @@
   },
   "join": {
     "join-utf8.log": "PASS",
-    "join.log": "PASS"
+    "join.log": "FAIL"
   },
   "ln": {
     "backup-1.log": "PASS",
@@ -335,7 +355,7 @@
     "hard-to-sym.log": "PASS",
     "misc.log": "PASS",
     "non-utf8-src.log": "PASS",
-    "relative.log": "PASS",
+    "relative.log": "FAIL",
     "sf-1.log": "PASS",
     "slash-decorated-nonexistent-dest.log": "PASS",
     "target-1.log": "PASS"
@@ -343,6 +363,7 @@
   "ls": {
     "a-option.log": "PASS",
     "abmon-align.log": "PASS",
+    "acl-cache.log": "PASS",
     "acl.log": "PASS",
     "birthtime.log": "PASS",
     "block-size.log": "PASS",
@@ -350,21 +371,24 @@
     "classify.log": "PASS",
     "color-clear-to-eol.log": "PASS",
     "color-dtype-dir.log": "PASS",
-    "color-ext.log": "PASS",
+    "color-ext.log": "FAIL",
     "color-norm.log": "PASS",
     "color-symlink-target.log": "PASS",
     "color-term.log": "PASS",
     "dangle.log": "PASS",
+    "dir.log": "PASS",
     "dired.log": "PASS",
     "file-type.log": "PASS",
     "follow-slink.log": "PASS",
-    "getxattr-speedup.log": "PASS",
+    "getxattr-speedup.log": "FAIL",
     "group-dirs.log": "PASS",
     "hex-option.log": "PASS",
     "hyperlink.log": "PASS",
     "infloop.log": "PASS",
     "inode.log": "PASS",
-    "ls-misc.log": "PASS",
+    "invalid-name-width.log": "FAIL",
+    "line-separator.log": "SKIP",
+    "ls-misc.log": "FAIL",
     "ls-time.log": "PASS",
     "m-option.log": "PASS",
     "multihardlink.log": "PASS",
@@ -402,28 +426,32 @@
     "basename.log": "PASS",
     "close-stdin.log": "FAIL",
     "close-stdout.log": "PASS",
-    "coreutils.log": "PASS",
-    "dircolors.log": "PASS",
+    "coreutils.log": "FAIL",
+    "dircolors.log": "FAIL",
     "dirname.log": "PASS",
     "echo.log": "PASS",
     "empty-backup-suffix.log": "PASS",
+    "exec-bad-unicode.log": "FAIL",
     "false-status.log": "PASS",
     "getopt_vs_usage.log": "SKIP",
+    "hostid.log": "PASS",
     "invalid-opt.log": "PASS",
     "io-errors.log": "FAIL",
     "just-created.log": "PASS",
     "kill.log": "PASS",
-    "mknod.log": "PASS",
-    "no-fork.log": "PASS",
+    "mknod.log": "FAIL",
+    "no-fork.log": "FAIL",
     "nohup.log": "PASS",
     "option-aliases.log": "PASS",
     "pathchk.log": "PASS",
+    "proc-self-comm.log": "FAIL",
     "read-errors.log": "FAIL",
-    "realpath.log": "PASS",
+    "realpath.log": "FAIL",
     "responsive.log": "FAIL",
-    "selinux.log": "PASS",
+    "selinux.log": "FAIL",
     "sleep.log": "PASS",
     "stdbuf.log": "PASS",
+    "strftime.log": "FAIL",
     "sync.log": "PASS",
     "time-style.log": "PASS",
     "traversal-missing.log": "FAIL",
@@ -436,11 +464,11 @@
     "user.log": "PASS",
     "warning-errors.log": "FAIL",
     "write-errors.log": "FAIL",
-    "xattr.log": "PASS",
     "xstrtol.log": "PASS",
     "yes.log": "PASS"
   },
   "mkdir": {
+    "context-optional.log": "FAIL",
     "p-1.log": "PASS",
     "p-2.log": "PASS",
     "p-3.log": "PASS",
@@ -458,10 +486,14 @@
     "t-slash.log": "PASS",
     "writable-under-readonly.log": "PASS"
   },
+  "mkfifo": {
+    "basic.log": "PASS"
+  },
   "mktemp": {
     "bad-unicode.log": "PASS",
     "mktemp-misc.log": "PASS",
     "mktemp.log": "PASS",
+    "unlink-race.log": "FAIL",
     "write-error.log": "PASS"
   },
   "mv": {
@@ -481,11 +513,11 @@
     "hard-4.log": "PASS",
     "hard-link-1.log": "PASS",
     "hardlink-case.log": "PASS",
-    "i-1.log": "PASS",
+    "i-1.log": "FAIL",
     "i-2.log": "PASS",
     "i-3.log": "PASS",
     "i-4.log": "PASS",
-    "i-5.log": "PASS",
+    "i-5.log": "FAIL",
     "i-link-no.log": "PASS",
     "into-self-2.log": "PASS",
     "into-self-3.log": "PASS",
@@ -493,8 +525,8 @@
     "into-self.log": "PASS",
     "leak-fd.log": "PASS",
     "meta-to-xpart.log": "PASS",
-    "mv-exchange.log": "PASS",
-    "mv-n.log": "PASS",
+    "mv-exchange.log": "FAIL",
+    "mv-n.log": "FAIL",
     "mv-special-1.log": "FAIL",
     "mv-special-2.log": "FAIL",
     "no-copy.log": "PASS",
@@ -511,7 +543,7 @@
     "symlink-onto-hardlink.log": "PASS",
     "to-symlink.log": "PASS",
     "trailing-slash.log": "PASS",
-    "update.log": "PASS"
+    "update.log": "FAIL"
   },
   "nice": {
     "nice-fail.log": "PASS",
@@ -520,7 +552,7 @@
   "nl": {
     "multibyte.log": "PASS",
     "multiple-files.log": "PASS",
-    "nl.log": "PASS"
+    "nl.log": "FAIL"
   },
   "nproc": {
     "nproc-avail.log": "PASS",
@@ -530,27 +562,31 @@
     "nproc-quota.log": "PASS"
   },
   "numfmt": {
+    "mb-delim-len.log": "SKIP",
     "mb-non-utf8.log": "PASS",
     "numfmt.log": "PASS"
   },
   "od": {
     "big-w.log": "PASS",
-    "od-N.log": "PASS",
+    "od-N.log": "FAIL",
     "od-endian.log": "PASS",
-    "od-float.log": "PASS",
-    "od-j.log": "PASS",
+    "od-float.log": "FAIL",
+    "od-j.log": "FAIL",
     "od-multiple-t.log": "PASS",
     "od-x8.log": "PASS",
     "od.log": "FAIL"
   },
   "paste": {
+    "closed-stdio.log": "FAIL",
     "multi-byte.log": "PASS",
-    "paste.log": "PASS"
+    "paste.log": "FAIL"
   },
   "pr": {
     "bounded-memory.log": "FAIL",
-    "options.log": "PASS",
-    "pr-tests.log": "FAIL"
+    "inf-loop.log": "FAIL",
+    "options.log": "FAIL",
+    "pr-tests.log": "FAIL",
+    "quote-headers.log": "FAIL"
   },
   "printf": {
     "printf-cov.log": "PASS",
@@ -559,11 +595,12 @@
     "printf-mb.log": "PASS",
     "printf-quote.log": "PASS",
     "printf-surprise.log": "PASS",
-    "printf.log": "FAIL"
+    "printf.log": "PASS"
   },
   "ptx": {
+    "context-regex.log": "PASS",
     "ptx-overrun.log": "PASS",
-    "ptx.log": "PASS",
+    "ptx.log": "FAIL",
     "word-regex-loop.log": "PASS"
   },
   "pwd": {
@@ -598,6 +635,7 @@
     "empty-name.log": "PASS",
     "ext3-perf.log": "PASS",
     "f-1.log": "PASS",
+    "f-then-i-no-operand.log": "PASS",
     "fail-2eperm.log": "PASS",
     "fail-eacces.log": "PASS",
     "hash.log": "PASS",
@@ -649,15 +687,20 @@
     "seq-io-errors.log": "PASS",
     "seq-locale.log": "PASS",
     "seq-long-double.log": "PASS",
-    "seq-precision.log": "PASS",
+    "seq-no-progress.log": "FAIL",
+    "seq-precision.log": "FAIL",
     "seq.log": "PASS"
   },
   "shred": {
+    "chmod-race.log": "FAIL",
+    "failed-close.log": "FAIL",
     "fifo.log": "PASS",
     "shred-exact.log": "PASS",
     "shred-passes.log": "PASS",
     "shred-remove.log": "PASS",
-    "shred-size.log": "PASS"
+    "shred-size.log": "PASS",
+    "unlink-race.log": "FAIL",
+    "verbose-quote.log": "FAIL"
   },
   "shuf": {
     "shuf-reservoir.log": "PASS",
@@ -667,7 +710,7 @@
     "sort-NaN-infloop.log": "PASS",
     "sort-benchmark-random.log": "PASS",
     "sort-buffer-size.log": "PASS",
-    "sort-compress-hang.log": "PASS",
+    "sort-compress-hang.log": "FAIL",
     "sort-compress-proc.log": "PASS",
     "sort-compress.log": "PASS",
     "sort-continue.log": "PASS",
@@ -681,6 +724,7 @@
     "sort-h-thousands-sep.log": "PASS",
     "sort-locale.log": "SKIP",
     "sort-merge-fdlimit.log": "PASS",
+    "sort-merge-race.log": "SKIP",
     "sort-merge.log": "PASS",
     "sort-month.log": "PASS",
     "sort-rand.log": "PASS",
@@ -701,11 +745,12 @@
     "l-chunk-root.log": "PASS",
     "l-chunk.log": "PASS",
     "line-bytes.log": "PASS",
-    "lines.log": "PASS",
+    "lines.log": "FAIL",
     "non-utf8.log": "PASS",
     "numeric.log": "PASS",
     "r-chunk.log": "PASS",
     "record-sep.log": "PASS",
+    "reopen-race.log": "FAIL",
     "split-io-err.log": "PASS",
     "suffix-auto-length.log": "PASS",
     "suffix-length.log": "PASS"
@@ -724,6 +769,7 @@
     "stty-invalid.log": "PASS",
     "stty-pairs.log": "PASS",
     "stty-row-col.log": "PASS",
+    "stty-save-speed.log": "FAIL",
     "stty.log": "PASS"
   },
   "tac": {
@@ -737,6 +783,7 @@
     "F-vs-missing.log": "PASS",
     "F-vs-rename.log": "PASS",
     "append-only.log": "PASS",
+    "append-to-input.log": "PASS",
     "assert-2.log": "PASS",
     "assert.log": "PASS",
     "basic-seek.log": "PASS",
@@ -751,7 +798,10 @@
     "inotify-dir-recreate.log": "PASS",
     "inotify-hash-abuse.log": "PASS",
     "inotify-hash-abuse2.log": "PASS",
+    "inotify-long-name.log": "PASS",
     "inotify-only-regular.log": "PASS",
+    "inotify-overflow.log": "FAIL",
+    "inotify-parent-hash.log": "PASS",
     "inotify-race.log": "SKIP",
     "inotify-race2.log": "SKIP",
     "inotify-rotate-resources.log": "FAIL",
@@ -764,12 +814,13 @@
     "proc-ksyms.log": "PASS",
     "quote-headers.log": "PASS",
     "retry.log": "PASS",
+    "short-read.log": "PASS",
     "start-middle.log": "PASS",
     "symlink.log": "PASS",
     "tail-c.log": "PASS",
     "tail-n0f.log": "PASS",
     "tail-sysfs.log": "PASS",
-    "tail.log": "PASS",
+    "tail.log": "FAIL",
     "truncate.log": "PASS",
     "wait.log": "PASS"
   },
@@ -783,15 +834,16 @@
     "test-N.log": "PASS",
     "test-diag.log": "PASS",
     "test-file.log": "PASS",
-    "test.log": "PASS"
+    "test.log": "FAIL"
   },
   "timeout": {
     "init-parent.log": "PASS",
+    "ptrace-traceme.log": "FAIL",
     "timeout-blocked.log": "PASS",
     "timeout-group.log": "PASS",
     "timeout-large-parameters.log": "PASS",
-    "timeout-parameters.log": "PASS",
-    "timeout.log": "PASS"
+    "timeout-parameters.log": "FAIL",
+    "timeout.log": "ERROR"
   },
   "touch": {
     "60-seconds.log": "PASS",
@@ -799,7 +851,7 @@
     "dir-1.log": "PASS",
     "empty-file.log": "PASS",
     "fail-diag.log": "PASS",
-    "fifo.log": "PASS",
+    "fifo.log": "FAIL",
     "no-create-missing.log": "PASS",
     "no-dereference.log": "PASS",
     "no-rights.log": "PASS",
@@ -819,7 +871,7 @@
     "truncate-dangling-symlink.log": "PASS",
     "truncate-dir-fail.log": "PASS",
     "truncate-fail-diag.log": "PASS",
-    "truncate-fifo.log": "PASS",
+    "truncate-fifo.log": "FAIL",
     "truncate-no-create-missing.log": "PASS",
     "truncate-overflow.log": "PASS",
     "truncate-owned-by-other.log": "PASS",
@@ -831,24 +883,26 @@
   },
   "unexpand": {
     "bounded-memory.log": "PASS",
-    "mb.log": "PASS",
-    "unexpand.log": "PASS"
+    "mb.log": "FAIL",
+    "unexpand.log": "FAIL"
   },
   "uniq": {
     "uniq-c-width.log": "PASS",
     "uniq-collate.log": "PASS",
     "uniq-perf.log": "PASS",
-    "uniq.log": "PASS"
+    "uniq.log": "FAIL"
   },
   "wc": {
+    "mb-non-utf8.log": "FAIL",
+    "page-size.log": "PASS",
     "wc-cpu.log": "PASS",
     "wc-files0-from.log": "PASS",
-    "wc-files0.log": "PASS",
+    "wc-files0.log": "FAIL",
     "wc-nbsp.log": "PASS",
     "wc-parallel.log": "PASS",
     "wc-proc.log": "PASS",
     "wc-sjis.log": "PASS",
     "wc-total.log": "PASS",
-    "wc.log": "PASS"
+    "wc.log": "FAIL"
   }
 }
