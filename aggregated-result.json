@@ -103,7 +103,7 @@
     "cp-HL.log": "PASS",
     "cp-a-selinux.log": "PASS",
     "cp-deref.log": "PASS",
-    "cp-i.log": "FAIL",
+    "cp-i.log": "PASS",
     "cp-mv-backup.log": "PASS",
     "cp-mv-enotsup-xattr.log": "PASS",
     "cp-parents.log": "PASS",
@@ -269,7 +269,7 @@
   },
   "env": {
     "env-S-script.log": "PASS",
-    "env-S.log": "FAIL",
+    "env-S.log": "PASS",
     "env-null.log": "PASS",
     "env-signal-handler.log": "FAIL",
     "env.log": "PASS",
@@ -278,7 +278,7 @@
   },
   "expand": {
     "bounded-memory.log": "PASS",
-    "expand.log": "FAIL",
+    "expand.log": "PASS",
     "mb.log": "PASS"
   },
   "expr": {
@@ -444,7 +444,7 @@
     "nohup.log": "PASS",
     "option-aliases.log": "PASS",
     "pathchk.log": "PASS",
-    "proc-self-comm.log": "FAIL",
+    "proc-self-comm.log": "PASS",
     "read-errors.log": "FAIL",
     "realpath.log": "FAIL",
     "responsive.log": "FAIL",
@@ -513,11 +513,11 @@
     "hard-4.log": "PASS",
     "hard-link-1.log": "PASS",
     "hardlink-case.log": "PASS",
-    "i-1.log": "FAIL",
+    "i-1.log": "PASS",
     "i-2.log": "PASS",
     "i-3.log": "PASS",
     "i-4.log": "PASS",
-    "i-5.log": "FAIL",
+    "i-5.log": "PASS",
     "i-link-no.log": "PASS",
     "into-self-2.log": "PASS",
     "into-self-3.log": "PASS",
@@ -526,7 +526,7 @@
     "leak-fd.log": "PASS",
     "meta-to-xpart.log": "PASS",
     "mv-exchange.log": "FAIL",
-    "mv-n.log": "FAIL",
+    "mv-n.log": "PASS",
     "mv-special-1.log": "FAIL",
     "mv-special-2.log": "FAIL",
     "no-copy.log": "PASS",
@@ -543,7 +543,7 @@
     "symlink-onto-hardlink.log": "PASS",
     "to-symlink.log": "PASS",
     "trailing-slash.log": "PASS",
-    "update.log": "FAIL"
+    "update.log": "PASS"
   },
   "nice": {
     "nice-fail.log": "PASS",
@@ -600,7 +600,7 @@
   "ptx": {
     "context-regex.log": "PASS",
     "ptx-overrun.log": "PASS",
-    "ptx.log": "FAIL",
+    "ptx.log": "PASS",
     "word-regex-loop.log": "PASS"
   },
   "pwd": {
@@ -834,7 +834,7 @@
     "test-N.log": "PASS",
     "test-diag.log": "PASS",
     "test-file.log": "PASS",
-    "test.log": "FAIL"
+    "test.log": "PASS"
   },
   "timeout": {
     "init-parent.log": "PASS",
