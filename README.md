@@ -12,6 +12,8 @@ breakdown of the GNU test results of the main branch can be found
 
 Refreshed twice a day by github actions. Changes are documented in the json file ([gnu-result.json](gnu-result.json)).
 
+Remaining failures are tracked in https://github.com/uutils/coreutils/issues/17844.
+
 Compares only the Linux execution.
 
 The percentages leave out the tests that can never pass for structural reasons -
@@ -34,12 +36,16 @@ https://github.com/mirror/busybox/tree/master/testsuite
 
 ![Busybox testsuite evolution](busybox-results.svg)
 
+Remaining failures are tracked in https://github.com/uutils/coreutils/issues/18037. GNU coreutils compatibility comes first: the cases expecting BusyBox-specific behaviour are disabled (uutils/coreutils#18036).
+
 ## Toybox testsuite comparison
 
 Similar results but using the toybox testsuite:
 https://github.com/landley/toybox/tree/master/tests
 
 ![Toybox testsuite evolution](toybox-results.svg)
+
+Remaining failures are tracked in https://github.com/uutils/coreutils/issues/18038. GNU coreutils compatibility comes first: the cases expecting Toybox-specific behaviour are disabled (uutils/coreutils#18036).
 
 ## Binary size evolution
 
