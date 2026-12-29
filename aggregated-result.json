@@ -45,8 +45,8 @@
     "setgid.log": "PASS",
     "silent.log": "PASS",
     "symlink-enotsup.log": "PASS",
-    "symlinks.log": "FAIL",
-    "thru-dangling.log": "FAIL",
+    "symlinks.log": "PASS",
+    "thru-dangling.log": "PASS",
     "umask-x.log": "PASS",
     "usage.log": "PASS"
   },
@@ -552,7 +552,7 @@
   "nl": {
     "multibyte.log": "PASS",
     "multiple-files.log": "PASS",
-    "nl.log": "FAIL"
+    "nl.log": "PASS"
   },
   "nproc": {
     "nproc-avail.log": "PASS",
@@ -568,16 +568,16 @@
   },
   "od": {
     "big-w.log": "PASS",
-    "od-N.log": "FAIL",
+    "od-N.log": "PASS",
     "od-endian.log": "PASS",
-    "od-float.log": "FAIL",
+    "od-float.log": "PASS",
     "od-j.log": "FAIL",
     "od-multiple-t.log": "PASS",
     "od-x8.log": "PASS",
     "od.log": "FAIL"
   },
   "paste": {
-    "closed-stdio.log": "FAIL",
+    "closed-stdio.log": "PASS",
     "multi-byte.log": "PASS",
     "paste.log": "FAIL"
   },
@@ -842,8 +842,8 @@
     "timeout-blocked.log": "PASS",
     "timeout-group.log": "PASS",
     "timeout-large-parameters.log": "PASS",
-    "timeout-parameters.log": "FAIL",
-    "timeout.log": "ERROR"
+    "timeout-parameters.log": "PASS",
+    "timeout.log": "FAIL"
   },
   "touch": {
     "60-seconds.log": "PASS",
