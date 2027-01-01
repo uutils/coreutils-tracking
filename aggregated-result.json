@@ -92,7 +92,7 @@
   },
   "cp": {
     "abuse.log": "PASS",
-    "acl.log": "FAIL",
+    "acl.log": "PASS",
     "attr-existing.log": "PASS",
     "backup-1.log": "PASS",
     "backup-dir.log": "FAIL",
@@ -155,7 +155,7 @@
     "sparse-perf.log": "PASS",
     "sparse-to-pipe.log": "PASS",
     "sparse.log": "PASS",
-    "special-bits.log": "FAIL",
+    "special-bits.log": "PASS",
     "special-f.log": "PASS",
     "src-base-dot.log": "PASS",
     "symlink-slash.log": "PASS",
@@ -174,7 +174,7 @@
   "cut": {
     "bounded-memory.log": "PASS",
     "cut-huge-range.log": "PASS",
-    "cut.log": "FAIL",
+    "cut.log": "PASS",
     "mb-non-utf8.log": "PASS",
     "mb-short-read.log": "FAIL"
   },
@@ -224,7 +224,7 @@
     "header.log": "PASS",
     "no-mtab-status-masked-proc.log": "PASS",
     "no-mtab-status.log": "PASS",
-    "open.log": "FAIL",
+    "open.log": "PASS",
     "over-mount-device.log": "PASS",
     "problematic-chars.log": "PASS",
     "skip-duplicates.log": "SKIP",
@@ -283,7 +283,7 @@
   },
   "expr": {
     "expr-multibyte.log": "PASS",
-    "expr.log": "FAIL"
+    "expr.log": "PASS"
   },
   "factor": {
     "factor-parallel.log": "PASS",
@@ -302,7 +302,7 @@
     "fold-nbsp.log": "PASS",
     "fold-spaces.log": "PASS",
     "fold-zero-width.log": "PASS",
-    "fold.log": "FAIL",
+    "fold.log": "PASS",
     "multiple-files.log": "PASS"
   },
   "groups": {
@@ -346,7 +346,7 @@
   },
   "join": {
     "join-utf8.log": "PASS",
-    "join.log": "FAIL"
+    "join.log": "PASS"
   },
   "ln": {
     "backup-1.log": "PASS",
@@ -446,7 +446,7 @@
     "pathchk.log": "PASS",
     "proc-self-comm.log": "PASS",
     "read-errors.log": "FAIL",
-    "realpath.log": "FAIL",
+    "realpath.log": "PASS",
     "responsive.log": "FAIL",
     "selinux.log": "FAIL",
     "sleep.log": "PASS",
@@ -468,7 +468,7 @@
     "yes.log": "PASS"
   },
   "mkdir": {
-    "context-optional.log": "FAIL",
+    "context-optional.log": "PASS",
     "p-1.log": "PASS",
     "p-2.log": "PASS",
     "p-3.log": "PASS",
@@ -493,7 +493,7 @@
     "bad-unicode.log": "PASS",
     "mktemp-misc.log": "PASS",
     "mktemp.log": "PASS",
-    "unlink-race.log": "FAIL",
+    "unlink-race.log": "PASS",
     "write-error.log": "PASS"
   },
   "mv": {
@@ -688,7 +688,7 @@
     "seq-locale.log": "PASS",
     "seq-long-double.log": "PASS",
     "seq-no-progress.log": "FAIL",
-    "seq-precision.log": "FAIL",
+    "seq-precision.log": "PASS",
     "seq.log": "PASS"
   },
   "shred": {
@@ -699,7 +699,7 @@
     "shred-passes.log": "PASS",
     "shred-remove.log": "PASS",
     "shred-size.log": "PASS",
-    "unlink-race.log": "FAIL",
+    "unlink-race.log": "PASS",
     "verbose-quote.log": "FAIL"
   },
   "shuf": {
@@ -745,7 +745,7 @@
     "l-chunk-root.log": "PASS",
     "l-chunk.log": "PASS",
     "line-bytes.log": "PASS",
-    "lines.log": "FAIL",
+    "lines.log": "PASS",
     "non-utf8.log": "PASS",
     "numeric.log": "PASS",
     "r-chunk.log": "PASS",
@@ -883,7 +883,7 @@
   },
   "unexpand": {
     "bounded-memory.log": "PASS",
-    "mb.log": "FAIL",
+    "mb.log": "PASS",
     "unexpand.log": "FAIL"
   },
   "uniq": {
